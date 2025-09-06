@@ -1,0 +1,15 @@
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\STRING.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\STRING.AssemblyInfoInputs.cache
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\STRING.AssemblyInfo.cs
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\STRING.csproj.CoreCompileInputs.cache
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\STRING.sourcelink.json
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\bin\Debug\net8.0\STRING.exe
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\bin\Debug\net8.0\STRING.deps.json
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\bin\Debug\net8.0\STRING.runtimeconfig.json
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\bin\Debug\net8.0\STRING.dll
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\bin\Debug\net8.0\STRING.pdb
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\STRING.dll
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\refint\STRING.dll
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\STRING.pdb
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\STRING.genruntimeconfig.cache
+C:\Users\emerg\Downloads\codigoslp1\String\STRING\obj\Debug\net8.0\ref\STRING.dll
